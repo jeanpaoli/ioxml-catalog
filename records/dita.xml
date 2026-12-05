@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="dita" status="active" xml-role="primary">
+  <dc:title>DITA</dc:title>
+  <dc:description>Darwin Information Typing Architecture: a topic-based model for authoring, reusing and publishing technical content, originally developed at IBM. Specialization lets organizations extend it without breaking their tools.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>OASIS DITA Technical Committee</dc:publisher>
+  <dcterms:issued>2005</dcterms:issued>
+  <doap:homepage>https://www.oasis-open.org/committees/dita/</doap:homepage>
+  <classification>
+    <function ref="text-encoding"/>
+    <domain ref="technical-documentation"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept4764">Documentation</dc:subject>
+  </classification>
+  <related ref="docbook" type="alternative-to"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

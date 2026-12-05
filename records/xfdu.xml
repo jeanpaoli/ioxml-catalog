@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="xfdu" status="active" xml-role="primary">
+  <dc:title>XFDU</dc:title>
+  <dcterms:alternative>XML Formatted Data Unit</dcterms:alternative>
+  <dc:description>XML Formatted Data Unit: a CCSDS standard for packaging data and metadata into a single unit for transfer and archiving. The SAFE format of ESA's Sentinel satellite products is based on it.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>CCSDS</dc:publisher>
+  <dcterms:issued>2008</dcterms:issued>
+  <formal-standard>ISO 13527</formal-standard>
+  <specification>https://ccsds.org/Pubs/661x0b1.pdf</specification>
+  <classification>
+    <function ref="packaging"/>
+    <domain ref="space-systems"/>
+    <domain ref="preservation-harvesting"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept629">Space technology</dc:subject>
+  </classification>
+  <related ref="mets" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

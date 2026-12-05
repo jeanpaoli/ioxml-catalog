@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="marcxml" status="active" xml-role="primary">
+  <dc:title>MARCXML</dc:title>
+  <dc:description>An XML representation of MARC 21 bibliographic, authority and holdings records, the cataloguing format of libraries. It lets MARC data be processed with XML tools without loss.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>Library of Congress</dc:publisher>
+  <dcterms:issued>2002</dcterms:issued>
+  <doap:homepage>https://www.loc.gov/standards/marcxml/</doap:homepage>
+  <classification>
+    <function ref="data-exchange"/>
+    <function ref="descriptive-metadata"/>
+    <domain ref="libraries"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept496">Libraries</dc:subject>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept3799">Cataloguing</dc:subject>
+  </classification>
+  <related ref="mods" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

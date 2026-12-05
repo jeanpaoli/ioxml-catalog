@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="cgmes" status="active" xml-role="primary">
+  <dc:title>CIM / CGMES</dc:title>
+  <dcterms:alternative>Common Grid Model Exchange Standard</dcterms:alternative>
+  <dc:description>Common Grid Model Exchange Standard: ENTSO-E's profile of the IEC Common Information Model (CIM), used by European transmission system operators to exchange power grid models in RDF/XML.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/DomainModel">Domain model</dcterms:type>
+  <dc:publisher>ENTSO-E</dc:publisher>
+  <dc:publisher>IEC TC 57</dc:publisher>
+  <formal-standard>IEC 61970</formal-standard>
+  <formal-standard>IEC 61968</formal-standard>
+  <doap:homepage>https://www.entsoe.eu/data/cim/</doap:homepage>
+  <classification>
+    <function ref="data-exchange"/>
+    <function ref="knowledge-organization"/>
+    <domain ref="energy-utilities"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept9508">Electric power</dc:subject>
+  </classification>
+  <related ref="rdf-xml" type="built-on"/>
+  <related ref="iec-61850-scl" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

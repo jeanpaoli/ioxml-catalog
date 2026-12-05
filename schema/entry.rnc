@@ -1,0 +1,75 @@
+# IOXML Catalog — record schema (RELAX NG, compact syntax)
+#
+# One file per catalogued XML application (a standard, a piece of software, a library,
+# a service or a project), in records/<id>.xml.
+# The record reuses existing vocabularies wherever possible:
+#   dc:, dcterms:  Dublin Core (title, description, publisher, dates, subjects)
+#   doap:          DOAP — Description Of A Project (homepage, repository)
+#   SPDX           license identifiers (license/@spdx)
+#   dcterms:type   ADMS asset types and DCMI Type (vocab/types.rdf)
+#   SKOS           type, function, domain, pathway and status values are concepts in vocab/*.rdf
+#   UNESCO         subject indexing via UNESCO Thesaurus concept URIs
+# Cross-field rules (vocabulary lookups, links between records) are in entry.sch.
+
+default namespace = "urn:ioxml:catalog"
+namespace dc = "http://purl.org/dc/elements/1.1/"
+namespace dcterms = "http://purl.org/dc/terms/"
+namespace doap = "http://usefulinc.com/ns/doap#"
+
+start = entry
+
+entry = element entry {
+  ## Short stable identifier; must equal the file name (without .xml).
+  attribute id { xsd:NCName },
+  ## Lifecycle status: a concept of vocab/status.rdf.
+  attribute status { "active" | "dormant" | "at-risk" | "superseded" },
+  ## Is XML the main format, or one serialization among others (JSON, CSV, ...)?
+  attribute xml-role { "primary" | "one-of-several" },
+
+  element dc:title { text },
+  element dcterms:alternative { text }*,
+  element dc:description { text },
+  ## What type of application this is. uri is a concept of vocab/types.rdf:
+  ## an ADMS asset type, a DCMI Type (Software, Service) or the catalogue's "Language".
+  element dcterms:type { attribute uri { url }, text }+,
+  element dc:publisher { text }+,
+  ## Year (or date) of first publication.
+  element dcterms:issued { xsd:gYear | xsd:date }?,
+  ## Formal standard designation, e.g. "ISO/IEC 19757-2".
+  element formal-standard { text }*,
+  element doap:homepage { url }?,
+  element specification { url }?,
+  element doap:repository { url }?,
+  element license { attribute spdx { text } }*,
+
+  element classification {
+    element function { ref }+,
+    element domain { ref }*,
+    ## Cross-cutting pathway (vocab/pathways.rdf), e.g. "minimal-computing".
+    element pathway { ref }*,
+    element dc:subject {
+      attribute scheme { "unesco" },
+      attribute uri { url },
+      text
+    }*
+  },
+
+  element status-note { text }?,
+  element related {
+    attribute ref { xsd:NCName },
+    attribute type { "see-also" | "built-on" | "superseded-by" | "alternative-to" }
+  }*,
+
+  element record-info {
+    element dcterms:created { xsd:date },
+    element dcterms:modified { xsd:date },
+    ## "draft": not yet validated by a curator. "reviewed": validated.
+    element curation {
+      attribute state { "draft" | "reviewed" },
+      text
+    }
+  }
+}
+
+ref = attribute ref { xsd:NCName }
+url = xsd:anyURI { pattern = "https?://.+" }

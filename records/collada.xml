@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="collada" status="dormant" xml-role="primary">
+  <dc:title>COLLADA</dc:title>
+  <dcterms:alternative>COLLAborative Design Activity</dcterms:alternative>
+  <dc:description>COLLAborative Design Activity: an XML format for exchanging 3D assets (geometry, materials, animation and physics) between content creation tools.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>Khronos Group</dc:publisher>
+  <dcterms:issued>2004</dcterms:issued>
+  <formal-standard>ISO/PAS 17506</formal-standard>
+  <doap:homepage>https://www.khronos.org/collada/</doap:homepage>
+  <classification>
+    <function ref="spatial-3d"/>
+    <function ref="graphics-math"/>
+    <domain ref="architecture-3d"/>
+    <domain ref="graphics"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept6012">Computer graphics</dc:subject>
+  </classification>
+  <status-note>The last version, 1.5, dates from 2008. Khronos now concentrates on glTF, a JSON-based format for delivering 3D assets; COLLADA remains in use for interchange between tools.</status-note>
+  <related ref="x3d" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

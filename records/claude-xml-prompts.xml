@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="claude-xml-prompts" status="active" xml-role="primary">
+  <dc:title>XML tags in Claude prompts</dc:title>
+  <dcterms:alternative>Structure prompts with XML tags</dcterms:alternative>
+  <dc:description>Anthropic's guidance for prompting Claude models: wrap each kind of content in a prompt (instructions, context, examples, variable inputs) in its own XML tag, such as &lt;instructions&gt;, &lt;context&gt; or &lt;input&gt;, so the model parses it without ambiguity. Tag names should be consistent and descriptive, and tags nest when content has a hierarchy: several &lt;document index="n"&gt; elements inside &lt;documents&gt;, each with &lt;source&gt; and &lt;document_content&gt;. Claude can also be asked to put its answer inside XML tags.</dc:description>
+  <dcterms:type uri="http://purl.org/dc/dcmitype/Text">Text</dcterms:type>
+  <dc:publisher>Anthropic</dc:publisher>
+  <doap:homepage>https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#structure-prompts-with-xml-tags</doap:homepage>
+  <classification>
+    <function ref="ai-prompt-structure"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept3052">Artificial intelligence</dc:subject>
+  </classification>
+  <related ref="dgml" type="see-also"/>
+  <related ref="doclang" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

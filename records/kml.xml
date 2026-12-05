@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="kml" status="active" xml-role="primary">
+  <dc:title>KML</dc:title>
+  <dcterms:alternative>Keyhole Markup Language</dcterms:alternative>
+  <dc:description>Keyhole Markup Language: an XML format for displaying geographic data in earth browsers and maps. Created for Google Earth, it became an OGC standard in 2008.</dc:description>
+  <dcterms:type uri="https://jeanpaoli.github.io/ioxml-catalog/vocab/types#language">Language</dcterms:type>
+  <dc:publisher>Open Geospatial Consortium</dc:publisher>
+  <dcterms:issued>2008</dcterms:issued>
+  <doap:homepage>https://www.ogc.org/standards/kml/</doap:homepage>
+  <classification>
+    <function ref="spatial-3d"/>
+    <domain ref="geospatial"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept3269">Cartography</dc:subject>
+  </classification>
+  <related ref="gml" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

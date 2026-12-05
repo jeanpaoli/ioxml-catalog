@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="darwin-core" status="active" xml-role="one-of-several">
+  <dc:title>Darwin Core</dc:title>
+  <dc:description>A vocabulary for sharing information about biological diversity: species occurrences, specimens and observations. GBIF uses it to publish billions of records. It can be expressed in XML or RDF, but is most often exchanged as CSV-based Darwin Core Archives.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>TDWG (Biodiversity Information Standards)</dc:publisher>
+  <dcterms:issued>2009</dcterms:issued>
+  <doap:homepage>https://dwc.tdwg.org/</doap:homepage>
+  <doap:repository>https://github.com/tdwg/dwc</doap:repository>
+  <license spdx="CC-BY-4.0"/>
+  <classification>
+    <function ref="descriptive-metadata"/>
+    <domain ref="biodiversity"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept4011">Biodiversity</dc:subject>
+  </classification>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="ihe-xds" status="active" xml-role="primary">
+  <dc:title>IHE XDS</dc:title>
+  <dcterms:alternative>Cross-Enterprise Document Sharing</dcterms:alternative>
+  <dc:description>Cross-Enterprise Document Sharing: an IHE profile for sharing clinical documents between hospitals, clinics and regions through a registry and repositories. It is built on the ebXML Registry standard and SOAP.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>IHE International</dc:publisher>
+  <doap:homepage>https://profiles.ihe.net/ITI/TF/Volume1/ch-10.html</doap:homepage>
+  <classification>
+    <function ref="protocols-web-services"/>
+    <domain ref="health-exchange"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept412">Health services</dc:subject>
+  </classification>
+  <related ref="ebxml" type="built-on"/>
+  <related ref="hl7-cda" type="see-also"/>
+  <related ref="soap" type="built-on"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="saxon" status="active" xml-role="primary">
+  <dc:title>Saxon</dc:title>
+  <dc:description>The reference processor for XSLT 3.0, XQuery 3.1 and XPath 3.1, available for Java, .NET, C/C++, Python, PHP and JavaScript. The open-source edition, Saxon-HE, builds this catalogue's website.</dc:description>
+  <dcterms:type uri="http://purl.org/dc/dcmitype/Software">Software</dcterms:type>
+  <dc:publisher>Saxonica</dc:publisher>
+  <doap:homepage>https://www.saxonica.com/</doap:homepage>
+  <license spdx="MPL-2.0"/>
+  <classification>
+    <function ref="transformation"/>
+    <function ref="querying"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept6081">Computer software</dc:subject>
+  </classification>
+  <related ref="xslt" type="built-on"/>
+  <related ref="xquery" type="built-on"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

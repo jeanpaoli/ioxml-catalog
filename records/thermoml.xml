@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="thermoml" status="active" xml-role="primary">
+  <dc:title>ThermoML</dc:title>
+  <dc:description>An XML standard for thermophysical and thermochemical property data, developed at NIST and published as an IUPAC standard. Several journals use it to deposit the data of published articles.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>NIST</dc:publisher>
+  <dc:publisher>IUPAC</dc:publisher>
+  <dcterms:issued>2003</dcterms:issued>
+  <doap:homepage>https://www.nist.gov/mml/acmd/trc/thermoml</doap:homepage>
+  <classification>
+    <function ref="data-exchange"/>
+    <domain ref="chemicals-materials"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept134">Thermodynamics</dc:subject>
+  </classification>
+  <related ref="cml" type="see-also"/>
+  <related ref="matml" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

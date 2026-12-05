@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="ifcxml" status="active" xml-role="one-of-several">
+  <dc:title>ifcXML</dc:title>
+  <dc:description>The XML encoding of IFC (Industry Foundation Classes), the open data model for building information modelling (BIM) maintained by buildingSMART International.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>buildingSMART International</dc:publisher>
+  <formal-standard>ISO 16739-1</formal-standard>
+  <doap:homepage>https://technical.buildingsmart.org/standards/ifc/</doap:homepage>
+  <classification>
+    <function ref="spatial-3d"/>
+    <function ref="data-exchange"/>
+    <domain ref="architecture-3d"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept4433">Construction industry</dc:subject>
+  </classification>
+  <related ref="gbxml" type="see-also"/>
+  <related ref="citygml" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

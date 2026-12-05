@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="lido" status="active" xml-role="primary">
+  <dc:title>LIDO</dc:title>
+  <dcterms:alternative>Lightweight Information Describing Objects</dcterms:alternative>
+  <dc:description>Lightweight Information Describing Objects: an XML schema for publishing and harvesting information about museum objects in art, cultural history, natural history and technology. Aggregators such as Europeana use it.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>ICOM CIDOC</dc:publisher>
+  <dcterms:issued>2010</dcterms:issued>
+  <doap:homepage>https://cidoc.mini.icom.museum/working-groups/lido/</doap:homepage>
+  <classification>
+    <function ref="descriptive-metadata"/>
+    <domain ref="museums"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept365">Museums</dc:subject>
+  </classification>
+  <related ref="vra-core" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

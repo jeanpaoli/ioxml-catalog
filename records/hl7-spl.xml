@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="hl7-spl" status="active" xml-role="primary">
+  <dc:title>HL7 SPL</dc:title>
+  <dcterms:alternative>Structured Product Labeling</dcterms:alternative>
+  <dc:description>Structured Product Labeling: an HL7 standard for medicine labels and package inserts, based on CDA. The US FDA requires drug labels in SPL and publishes them through DailyMed.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>HL7 International</dc:publisher>
+  <dc:publisher>FDA</dc:publisher>
+  <doap:homepage>https://www.fda.gov/industry/fda-data-standards-advisory-board/structured-product-labeling-resources</doap:homepage>
+  <classification>
+    <function ref="text-encoding"/>
+    <domain ref="clinical-research"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept5033">Drugs</dc:subject>
+  </classification>
+  <related ref="hl7-cda" type="built-on"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

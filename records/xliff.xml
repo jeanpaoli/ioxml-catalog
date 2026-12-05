@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="xliff" status="active" xml-role="primary">
+  <dc:title>XLIFF</dc:title>
+  <dcterms:alternative>XML Localization Interchange File Format</dcterms:alternative>
+  <dc:description>XML Localization Interchange File Format: the OASIS standard for passing content through localization. Source text, translations and their status travel between authoring and translation tools.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>OASIS XLIFF Technical Committee</dc:publisher>
+  <dcterms:issued>2002</dcterms:issued>
+  <formal-standard>ISO 21720</formal-standard>
+  <doap:homepage>https://www.oasis-open.org/committees/xliff/</doap:homepage>
+  <classification>
+    <function ref="multilingual-terminology"/>
+    <function ref="data-exchange"/>
+    <domain ref="terminology-translation"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept314">Translation</dc:subject>
+  </classification>
+  <related ref="tmx" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

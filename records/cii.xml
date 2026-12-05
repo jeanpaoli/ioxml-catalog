@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="cii" status="active" xml-role="primary">
+  <dc:title>UN/CEFACT CII</dc:title>
+  <dcterms:alternative>Cross Industry Invoice</dcterms:alternative>
+  <dc:description>Cross Industry Invoice: the UN/CEFACT XML invoice message, built from its Core Components Library. With UBL, it is one of the two syntaxes of the European e-invoicing standard EN 16931.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>UN/CEFACT</dc:publisher>
+  <doap:homepage>https://unece.org/trade/uncefact/xml-schemas</doap:homepage>
+  <classification>
+    <function ref="data-exchange"/>
+    <domain ref="e-invoicing"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept5657">Electronic commerce</dc:subject>
+  </classification>
+  <related ref="ubl" type="alternative-to"/>
+  <related ref="factur-x" type="see-also"/>
+  <related ref="ebxml" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

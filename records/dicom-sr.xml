@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="dicom-sr" status="active" xml-role="one-of-several">
+  <dc:title>DICOM Structured Reporting</dc:title>
+  <dc:description>DICOM's model for structured reports: measurements, findings and coded observations linked to the images they describe. SR documents can be represented in DICOM Native XML and mapped to HL7 CDA.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>NEMA</dc:publisher>
+  <doap:homepage>https://www.dicomstandard.org/</doap:homepage>
+  <classification>
+    <function ref="text-encoding"/>
+    <function ref="data-exchange"/>
+    <domain ref="medical-imaging"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept241">Medical sciences</dc:subject>
+  </classification>
+  <related ref="dicom-native-xml" type="see-also"/>
+  <related ref="hl7-cda" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

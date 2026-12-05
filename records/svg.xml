@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="svg" status="active" xml-role="primary">
+  <dc:title>SVG</dc:title>
+  <dcterms:alternative>Scalable Vector Graphics</dcterms:alternative>
+  <dc:description>Scalable Vector Graphics: an XML language for two-dimensional vector graphics, supported natively by every web browser. Used everywhere from icons and maps to data visualizations, including this site's logo.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>W3C</dc:publisher>
+  <dcterms:issued>2001</dcterms:issued>
+  <doap:homepage>https://www.w3.org/Graphics/SVG/</doap:homepage>
+  <specification>https://www.w3.org/TR/SVG2/</specification>
+  <classification>
+    <function ref="graphics-math"/>
+    <function ref="presentation"/>
+    <domain ref="graphics"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept523">Information technology</dc:subject>
+  </classification>
+  <related ref="mathml" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

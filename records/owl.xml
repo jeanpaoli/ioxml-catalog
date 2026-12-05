@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="owl" status="active" xml-role="one-of-several">
+  <dc:title>OWL</dc:title>
+  <dcterms:alternative>Web Ontology Language</dcterms:alternative>
+  <dc:description>Web Ontology Language: a language for ontologies on the Semantic Web, with classes, properties and logical constraints. OWL 2 has an XML serialization, OWL/XML, alongside RDF/XML and other syntaxes.</dc:description>
+  <dcterms:type uri="https://jeanpaoli.github.io/ioxml-catalog/vocab/types#language">Language</dcterms:type>
+  <dc:publisher>W3C</dc:publisher>
+  <dcterms:issued>2004</dcterms:issued>
+  <doap:homepage>https://www.w3.org/OWL/</doap:homepage>
+  <specification>https://www.w3.org/TR/owl2-overview/</specification>
+  <classification>
+    <function ref="knowledge-organization"/>
+    <domain ref="semantic-web"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept450">Computer science</dc:subject>
+  </classification>
+  <related ref="rdf-xml" type="see-also"/>
+  <related ref="skos" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

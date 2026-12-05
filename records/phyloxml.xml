@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="phyloxml" status="at-risk" xml-role="primary">
+  <dc:title>phyloXML</dc:title>
+  <dc:description>An XML language for phylogenetic trees and associated data: taxonomy, sequences, distributions and events such as gene duplications.</dc:description>
+  <dcterms:type uri="https://jeanpaoli.github.io/ioxml-catalog/vocab/types#language">Language</dcterms:type>
+  <dc:publisher>phyloXML project</dc:publisher>
+  <dcterms:issued>2009</dcterms:issued>
+  <specification>https://doi.org/10.1186/1471-2105-10-356</specification>
+  <classification>
+    <function ref="data-exchange"/>
+    <domain ref="phylogenetics"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept4044">Evolution</dc:subject>
+  </classification>
+  <status-note>The project domain, phyloxml.org, has lapsed and now serves unrelated content. The format is described in the 2009 article in BMC Bioinformatics and is still read and written by tools such as Biopython.</status-note>
+  <related ref="nexml" type="alternative-to"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

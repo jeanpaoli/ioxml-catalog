@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="xpath" status="active" xml-role="primary">
+  <dc:title>XPath</dc:title>
+  <dcterms:alternative>XML Path Language</dcterms:alternative>
+  <dc:description>XML Path Language: the expression language for selecting nodes and computing values in XML documents. XSLT, XQuery, Schematron and XForms all use it; version 3.1 (2017) adds maps, arrays and JSON.</dc:description>
+  <dcterms:type uri="https://jeanpaoli.github.io/ioxml-catalog/vocab/types#language">Language</dcterms:type>
+  <dc:publisher>W3C</dc:publisher>
+  <dcterms:issued>1999</dcterms:issued>
+  <specification>https://www.w3.org/TR/xpath-31/</specification>
+  <classification>
+    <function ref="addressing-linking"/>
+    <function ref="querying"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept450">Computer science</dc:subject>
+  </classification>
+  <related ref="xslt" type="see-also"/>
+  <related ref="xquery" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

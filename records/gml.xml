@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="gml" status="active" xml-role="primary">
+  <dc:title>GML</dc:title>
+  <dcterms:alternative>Geography Markup Language</dcterms:alternative>
+  <dc:description>Geography Markup Language: the OGC's XML grammar for geographic features, with geometry, coordinate reference systems, topology and time. Many domain schemas are built on it, including CityGML, AIXM and IWXXM.</dc:description>
+  <dcterms:type uri="https://jeanpaoli.github.io/ioxml-catalog/vocab/types#language">Language</dcterms:type>
+  <dc:publisher>Open Geospatial Consortium</dc:publisher>
+  <dc:publisher>ISO/TC 211</dc:publisher>
+  <dcterms:issued>2000</dcterms:issued>
+  <formal-standard>ISO 19136</formal-standard>
+  <doap:homepage>https://www.ogc.org/standards/gml/</doap:homepage>
+  <classification>
+    <function ref="spatial-3d"/>
+    <domain ref="geospatial"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept3269">Cartography</dc:subject>
+  </classification>
+  <related ref="citygml" type="see-also"/>
+  <related ref="kml" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

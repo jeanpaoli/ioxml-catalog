@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="automationml" status="active" xml-role="primary">
+  <dc:title>AutomationML</dc:title>
+  <dc:description>A neutral XML-based data format for exchanging engineering data between the tools used to design production systems: plant topology, geometry, kinematics and control logic. It is built on CAEX (IEC 62424), COLLADA and PLCopen XML.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>AutomationML e.V.</dc:publisher>
+  <formal-standard>IEC 62714</formal-standard>
+  <doap:homepage>https://www.automationml.org/</doap:homepage>
+  <classification>
+    <function ref="data-exchange"/>
+    <domain ref="industrial-automation"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept608">Industry</dc:subject>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept623">Engineering</dc:subject>
+  </classification>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

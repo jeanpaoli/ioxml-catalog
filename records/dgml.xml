@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="dgml" status="active" xml-role="primary">
+  <dc:title>DGML</dc:title>
+  <dcterms:alternative>Document Graph Markup Language</dcterms:alternative>
+  <dc:description>A semantic XML representation of business documents for the age of document AI. Its tags say what each element is in the document's domain (a contract clause, an invoice line item, a policy definition) rather than how it looked on the page, and documents of the same kind share the same vocabulary, so a whole corpus can be queried and reasoned over. DGML keeps document order while expressing relationships as a graph, and any element subtree can be hashed and anchored independently to prove its origin.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>DGML open initiative (Docugami and Inveniam)</dc:publisher>
+  <doap:homepage>https://dgml.io/</doap:homepage>
+  <specification>https://github.com/dgml-io/dgml-spec</specification>
+  <doap:repository>https://github.com/dgml-io/dgml</doap:repository>
+  <license spdx="Apache-2.0"/>
+  <classification>
+    <function ref="text-encoding"/>
+    <function ref="data-exchange"/>
+    <function ref="ai-document-representation"/>
+    <domain ref="commerce"/>
+    <domain ref="law-government"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept523">Information technology</dc:subject>
+  </classification>
+  <related ref="doclang" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

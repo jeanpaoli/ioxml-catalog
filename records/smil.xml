@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="smil" status="dormant" xml-role="primary">
+  <dc:title>SMIL</dc:title>
+  <dcterms:alternative>Synchronized Multimedia Integration Language</dcterms:alternative>
+  <dc:description>Synchronized Multimedia Integration Language: describes the timing, layout and synchronization of audio, video, images and text in a presentation. DAISY talking books and EPUB 3 media overlays use it.</dc:description>
+  <dcterms:type uri="https://jeanpaoli.github.io/ioxml-catalog/vocab/types#language">Language</dcterms:type>
+  <dc:publisher>W3C</dc:publisher>
+  <dcterms:issued>1998</dcterms:issued>
+  <specification>https://www.w3.org/TR/SMIL3/</specification>
+  <classification>
+    <function ref="multimedia-timed-text"/>
+    <domain ref="audiovisual"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept3340">Audiovisual materials</dc:subject>
+  </classification>
+  <status-note>W3C work on SMIL ended with SMIL 3.0 (2008). The language lives on in EPUB 3 media overlays and DAISY digital talking books.</status-note>
+  <related ref="ttml" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

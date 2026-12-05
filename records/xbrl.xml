@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="xbrl" status="active" xml-role="primary">
+  <dc:title>XBRL</dc:title>
+  <dcterms:alternative>eXtensible Business Reporting Language</dcterms:alternative>
+  <dc:description>eXtensible Business Reporting Language: the global standard for digital financial and business reporting, required by securities regulators and tax authorities in many countries. Its taxonomies give every reported fact a precise meaning.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>XBRL International</dc:publisher>
+  <dcterms:issued>2000</dcterms:issued>
+  <doap:homepage>https://www.xbrl.org/</doap:homepage>
+  <classification>
+    <function ref="data-exchange"/>
+    <domain ref="financial-reporting"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept1183">Accounting</dc:subject>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept663">Finance</dc:subject>
+  </classification>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

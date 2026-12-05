@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="ead" status="active" xml-role="primary">
+  <dc:title>EAD</dc:title>
+  <dcterms:alternative>Encoded Archival Description</dcterms:alternative>
+  <dc:description>Encoded Archival Description: the standard for encoding finding aids, the inventories that describe archival collections. EAD3 (2015) is maintained by the Society of American Archivists with the Library of Congress.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>Society of American Archivists</dc:publisher>
+  <dc:publisher>Library of Congress</dc:publisher>
+  <dcterms:issued>1998</dcterms:issued>
+  <doap:homepage>https://www.loc.gov/ead/</doap:homepage>
+  <classification>
+    <function ref="descriptive-metadata"/>
+    <domain ref="archives"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept492">Archives</dc:subject>
+  </classification>
+  <related ref="mets" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>
