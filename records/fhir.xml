@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="fhir" status="active" xml-role="one-of-several">
+  <dc:title>HL7 FHIR</dc:title>
+  <dcterms:alternative>Fast Healthcare Interoperability Resources</dcterms:alternative>
+  <dc:description>Fast Healthcare Interoperability Resources: HL7's standard for exchanging health data through web APIs, organized into resources such as Patient and Observation. Every resource has XML and JSON representations; JSON is more common.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>HL7 International</dc:publisher>
+  <dcterms:issued>2014</dcterms:issued>
+  <doap:homepage>https://hl7.org/fhir/</doap:homepage>
+  <classification>
+    <function ref="data-exchange"/>
+    <function ref="protocols-web-services"/>
+    <domain ref="clinical-documents"/>
+    <domain ref="health-exchange"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept412">Health services</dc:subject>
+  </classification>
+  <related ref="hl7-cda" type="see-also"/>
+  <related ref="hl7-v3" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

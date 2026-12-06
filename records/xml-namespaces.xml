@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="xml-namespaces" status="active" xml-role="primary">
+  <dc:title>Namespaces in XML</dc:title>
+  <dc:description>Qualifies element and attribute names with URIs, so that vocabularies from different sources can be mixed in one document without name clashes.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/SyntaxEncodingScheme">Syntax encoding scheme</dcterms:type>
+  <dc:publisher>W3C</dc:publisher>
+  <dcterms:issued>1999</dcterms:issued>
+  <specification>https://www.w3.org/TR/xml-names/</specification>
+  <classification>
+    <function ref="syntax-data-model"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept450">Computer science</dc:subject>
+  </classification>
+  <related ref="xml" type="built-on"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

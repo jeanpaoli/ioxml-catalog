@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="pdbml" status="active" xml-role="one-of-several">
+  <dc:title>PDBML</dc:title>
+  <dc:description>The XML representation of Protein Data Bank entries, the three-dimensional structures of proteins and nucleic acids, derived from the PDBx/mmCIF dictionary.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>wwPDB</dc:publisher>
+  <dcterms:issued>2005</dcterms:issued>
+  <doap:homepage>https://pdbml.wwpdb.org/</doap:homepage>
+  <classification>
+    <function ref="data-exchange"/>
+    <function ref="spatial-3d"/>
+    <domain ref="sequences-structures"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept3947">Proteins</dc:subject>
+  </classification>
+  <related ref="uniprot-xml" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

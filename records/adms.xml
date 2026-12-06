@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="adms" status="active" xml-role="one-of-several">
+  <dc:title>ADMS</dc:title>
+  <dcterms:alternative>Asset Description Metadata Schema</dcterms:alternative>
+  <dc:description>Asset Description Metadata Schema: a vocabulary for describing semantic assets (schemas, data models, code lists, taxonomies), defined as a profile of DCAT. This catalogue types its entries with ADMS asset types.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Ontology">Ontology</dcterms:type>
+  <dc:publisher>European Commission SEMIC</dc:publisher>
+  <dc:publisher>W3C</dc:publisher>
+  <dcterms:issued>2012</dcterms:issued>
+  <doap:homepage>https://semiceu.github.io/ADMS/releases/2.00/</doap:homepage>
+  <specification>https://www.w3.org/TR/vocab-adms/</specification>
+  <classification>
+    <function ref="descriptive-metadata"/>
+    <domain ref="generic-metadata"/>
+    <domain ref="semantic-web"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept3799">Cataloguing</dc:subject>
+  </classification>
+  <related ref="dcat" type="built-on"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

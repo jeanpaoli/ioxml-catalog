@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="musicxml" status="active" xml-role="primary">
+  <dc:title>MusicXML</dc:title>
+  <dc:description>The standard interchange format for digital sheet music, supported by hundreds of notation, scanning and sequencing applications. Created by Recordare and maintained by the W3C Music Notation Community Group since 2015.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>W3C Music Notation Community Group</dc:publisher>
+  <dcterms:issued>2004</dcterms:issued>
+  <doap:homepage>https://www.musicxml.com/</doap:homepage>
+  <doap:repository>https://github.com/w3c/musicxml</doap:repository>
+  <classification>
+    <function ref="music-encoding"/>
+    <domain ref="music"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept353">Music</dc:subject>
+  </classification>
+  <related ref="mei" type="alternative-to"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

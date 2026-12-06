@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="landxml" status="dormant" xml-role="primary">
+  <dc:title>LandXML</dc:title>
+  <dc:description>An XML format for civil engineering and survey data (alignments, surfaces, parcels and pipe networks) exchanged between design and surveying software.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>LandXML.org</dc:publisher>
+  <dcterms:issued>2000</dcterms:issued>
+  <doap:homepage>http://www.landxml.org/</doap:homepage>
+  <classification>
+    <function ref="data-exchange"/>
+    <function ref="spatial-3d"/>
+    <domain ref="architecture-3d"/>
+    <domain ref="geospatial"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept615">Surveying</dc:subject>
+  </classification>
+  <status-note>The last released version, LandXML 1.2, dates from 2008. Civil design and surveying software still supports it.</status-note>
+  <related ref="ifcxml" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

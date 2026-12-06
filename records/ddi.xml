@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="ddi" status="active" xml-role="primary">
+  <dc:title>DDI</dc:title>
+  <dcterms:alternative>Data Documentation Initiative</dcterms:alternative>
+  <dc:description>Data Documentation Initiative: a standard for describing data from the social, behavioural and economic sciences (surveys, questionnaires, variables, datasets) across their lifecycle.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>DDI Alliance</dc:publisher>
+  <dcterms:issued>2000</dcterms:issued>
+  <doap:homepage>https://ddialliance.org/</doap:homepage>
+  <classification>
+    <function ref="descriptive-metadata"/>
+    <domain ref="generic-metadata"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept380">Social sciences</dc:subject>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept119">Statistics</dc:subject>
+  </classification>
+  <related ref="datacite" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

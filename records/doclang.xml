@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="doclang" status="active" xml-role="primary">
+  <dc:title>DocLang</dc:title>
+  <dc:description>An AI-native document format: a constrained dialect of XML that represents a document's structure, semantics, layout and geometry compactly, so that language models can read it with fewer tokens. It grew out of IBM's Docling project, is co-developed with ABBYY, NVIDIA, Red Hat and HumanSignal, and since June 2026 has been developed as an open specification by an LF AI &amp; Data Foundation working group.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>LF AI &amp; Data Foundation, DocLang Specification Working Group</dc:publisher>
+  <dcterms:issued>2026</dcterms:issued>
+  <doap:homepage>https://doclang.ai/</doap:homepage>
+  <doap:repository>https://github.com/doclang-project/doclang</doap:repository>
+  <license spdx="Apache-2.0"/>
+  <classification>
+    <function ref="text-encoding"/>
+    <function ref="layout-text-recognition"/>
+    <function ref="ai-document-representation"/>
+    <domain ref="knowledge-data"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept523">Information technology</dc:subject>
+  </classification>
+  <related ref="dgml" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

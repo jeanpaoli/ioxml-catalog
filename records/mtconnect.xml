@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="mtconnect" status="active" xml-role="primary">
+  <dc:title>MTConnect</dc:title>
+  <dc:description>A standard for reading data from machine tools and other manufacturing equipment: device descriptions and streams of observations, served as XML over HTTP.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>MTConnect Institute</dc:publisher>
+  <dcterms:issued>2008</dcterms:issued>
+  <formal-standard>ANSI/MTC1.4</formal-standard>
+  <doap:homepage>https://www.mtconnect.org/</doap:homepage>
+  <classification>
+    <function ref="data-exchange"/>
+    <function ref="protocols-web-services"/>
+    <domain ref="industrial-automation"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept607">Industrial production</dc:subject>
+  </classification>
+  <related ref="opc-ua-nodeset" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

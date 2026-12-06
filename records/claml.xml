@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="claml" status="active" xml-role="primary">
+  <dc:title>ClaML</dc:title>
+  <dcterms:alternative>Classification Markup Language</dcterms:alternative>
+  <dc:description>Classification Markup Language: an XML format for publishing medical classifications. The World Health Organization uses it to distribute ICD-10, and national bodies use it for their versions.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>ISO/TC 215</dc:publisher>
+  <dcterms:issued>2013</dcterms:issued>
+  <formal-standard>ISO 13120</formal-standard>
+  <doap:homepage>https://www.iso.org/standard/52981.html</doap:homepage>
+  <classification>
+    <function ref="knowledge-organization"/>
+    <domain ref="health-classifications"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept8188">Diseases</dc:subject>
+  </classification>
+  <related ref="skos" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

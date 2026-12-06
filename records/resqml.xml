@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="resqml" status="active" xml-role="one-of-several">
+  <dc:title>RESQML</dc:title>
+  <dc:description>The Energistics standard for reservoir models: geological structures, grids and properties exchanged between subsurface modelling applications. XML carries the model, HDF5 the large arrays.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>Energistics</dc:publisher>
+  <doap:homepage>https://www.energistics.org/resqml-data-standards</doap:homepage>
+  <classification>
+    <function ref="data-exchange"/>
+    <function ref="spatial-3d"/>
+    <domain ref="oil-gas"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept11249">Petroleum industry</dc:subject>
+  </classification>
+  <related ref="witsml" type="see-also"/>
+  <related ref="prodml" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

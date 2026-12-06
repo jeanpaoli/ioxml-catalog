@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="ebxml" status="at-risk" xml-role="primary">
+  <dc:title>ebXML</dc:title>
+  <dcterms:alternative>Electronic Business using XML</dcterms:alternative>
+  <dc:description>Electronic Business using XML: a modular suite of specifications for business-to-business exchange, covering messaging, registries, collaboration protocols and core components.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>OASIS</dc:publisher>
+  <dc:publisher>UN/CEFACT</dc:publisher>
+  <dcterms:issued>2001</dcterms:issued>
+  <formal-standard>ISO 15000</formal-standard>
+  <classification>
+    <function ref="protocols-web-services"/>
+    <function ref="data-exchange"/>
+    <domain ref="b2b"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept5657">Electronic commerce</dc:subject>
+  </classification>
+  <status-note>Still an ISO standard (ISO 15000), and the ebXML Registry underpins IHE XDS in healthcare. But in e-commerce practice most of its role has gone to UBL and UN/CEFACT CII. Proposed in the project document as an early test case for workplan step 3.</status-note>
+  <related ref="ubl" type="alternative-to"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

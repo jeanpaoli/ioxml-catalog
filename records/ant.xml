@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="ant" status="active" xml-role="primary">
+  <dc:title>Apache Ant</dc:title>
+  <dc:description>A Java build tool whose build files are XML: targets, tasks and their dependencies are written in build.xml.</dc:description>
+  <dcterms:type uri="http://purl.org/dc/dcmitype/Software">Software</dcterms:type>
+  <dc:publisher>Apache Software Foundation</dc:publisher>
+  <dcterms:issued>2000</dcterms:issued>
+  <doap:homepage>https://ant.apache.org/</doap:homepage>
+  <doap:repository>https://github.com/apache/ant</doap:repository>
+  <license spdx="Apache-2.0"/>
+  <classification>
+    <function ref="configuration-build"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept6081">Computer software</dc:subject>
+  </classification>
+  <related ref="maven-pom" type="alternative-to"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

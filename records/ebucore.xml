@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="ebucore" status="active" xml-role="primary">
+  <dc:title>EBUCore</dc:title>
+  <dc:description>The European Broadcasting Union's metadata set for audiovisual content: titles, contributors, technical formats, rights and publication events. It is based on Dublin Core.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>European Broadcasting Union</dc:publisher>
+  <formal-standard>EBU Tech 3293</formal-standard>
+  <doap:homepage>https://tech.ebu.ch/MetadataEbuCore</doap:homepage>
+  <classification>
+    <function ref="descriptive-metadata"/>
+    <function ref="technical-metadata"/>
+    <domain ref="audiovisual"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept478">Broadcasting</dc:subject>
+  </classification>
+  <related ref="dublin-core" type="built-on"/>
+  <related ref="ttml" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

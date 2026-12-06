@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="step-xml" status="active" xml-role="one-of-several">
+  <dc:title>STEP-XML</dc:title>
+  <dcterms:alternative>ISO 10303-28</dcterms:alternative>
+  <dc:description>The XML representation of STEP (ISO 10303) product data, such as geometry, product structure and engineering properties, as an alternative to the STEP physical file format.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>ISO/TC 184/SC 4</dc:publisher>
+  <formal-standard>ISO 10303-28</formal-standard>
+  <doap:homepage>https://www.iso.org/standard/40646.html</doap:homepage>
+  <classification>
+    <function ref="data-exchange"/>
+    <domain ref="product-engineering"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept623">Engineering</dc:subject>
+  </classification>
+  <related ref="qif" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

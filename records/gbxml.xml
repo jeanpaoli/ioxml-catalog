@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="gbxml" status="active" xml-role="primary">
+  <dc:title>gbXML</dc:title>
+  <dcterms:alternative>Green Building XML</dcterms:alternative>
+  <dc:description>Green Building XML: a schema for passing building models to energy analysis tools, with spaces, surfaces, constructions and HVAC zones. Supported by most BIM and building simulation software.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>Green Building XML Schema, Inc.</dc:publisher>
+  <doap:homepage>https://www.gbxml.org/</doap:homepage>
+  <classification>
+    <function ref="data-exchange"/>
+    <domain ref="architecture-3d"/>
+    <domain ref="energy-utilities"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept4433">Construction industry</dc:subject>
+  </classification>
+  <related ref="ifcxml" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

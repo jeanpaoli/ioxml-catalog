@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="atom" status="active" xml-role="primary">
+  <dc:title>Atom</dc:title>
+  <dcterms:alternative>Atom Syndication Format</dcterms:alternative>
+  <dc:description>The Atom Syndication Format: an IETF standard for web feeds, with a companion publishing protocol, AtomPub. This catalogue publishes an Atom feed of its entries.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>IETF</dc:publisher>
+  <dcterms:issued>2005</dcterms:issued>
+  <formal-standard>RFC 4287</formal-standard>
+  <specification>https://www.rfc-editor.org/rfc/rfc4287</specification>
+  <classification>
+    <function ref="syndication"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept17067">Internet</dc:subject>
+  </classification>
+  <related ref="rss" type="alternative-to"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

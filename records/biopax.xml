@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="biopax" status="active" xml-role="primary">
+  <dc:title>BioPAX</dc:title>
+  <dcterms:alternative>Biological Pathway Exchange</dcterms:alternative>
+  <dc:description>Biological Pathway Exchange: an OWL ontology for pathway data (metabolism, signalling, gene regulation, molecular interactions), exchanged in RDF/XML. Reactome and Pathway Commons use it.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Ontology">Ontology</dcterms:type>
+  <dc:publisher>BioPAX community</dc:publisher>
+  <doap:homepage>https://www.biopax.org/</doap:homepage>
+  <classification>
+    <function ref="knowledge-organization"/>
+    <function ref="data-exchange"/>
+    <domain ref="systems-biology"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept226">Molecular biology</dc:subject>
+  </classification>
+  <related ref="owl" type="built-on"/>
+  <related ref="sbml" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

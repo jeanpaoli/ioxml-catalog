@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="mathml" status="active" xml-role="primary">
+  <dc:title>MathML</dc:title>
+  <dcterms:alternative>Mathematical Markup Language</dcterms:alternative>
+  <dc:description>Mathematical Markup Language: encodes both the presentation and the meaning of mathematical notation. Rendered natively by major browsers and essential for accessible mathematics.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>W3C</dc:publisher>
+  <dcterms:issued>1998</dcterms:issued>
+  <formal-standard>ISO/IEC 40314</formal-standard>
+  <doap:homepage>https://www.w3.org/Math/</doap:homepage>
+  <specification>https://www.w3.org/TR/MathML3/</specification>
+  <classification>
+    <function ref="graphics-math"/>
+    <domain ref="graphics"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept118">Mathematics</dc:subject>
+  </classification>
+  <related ref="svg" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

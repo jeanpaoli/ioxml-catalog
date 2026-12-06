@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IOXML Catalog — the values allowed in a record's dcterms:type (SKOS).
+     Values come from existing vocabularies wherever possible:
+       ADMS asset types   http://purl.org/adms/assettype/  (for standards, schemas, vocabularies)
+       DCMI Type          http://purl.org/dc/dcmitype/     (for software, services and written guidance)
+     One value is defined by the catalogue itself, because neither list covers it: Language.
+     The two top concepts only group the values for browsing. -->
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+         xmlns:dcterms="http://purl.org/dc/terms/"
+         xml:base="https://jeanpaoli.github.io/ioxml-catalog/vocab/types">
+  <skos:ConceptScheme rdf:about="">
+    <dcterms:title xml:lang="en">IOXML types of application</dcterms:title>
+    <dcterms:description xml:lang="en">Allowed values of dcterms:type in catalogue records, drawn from ADMS and the DCMI Type Vocabulary.</dcterms:description>
+    <skos:hasTopConcept rdf:resource="#standards"/>
+    <skos:hasTopConcept rdf:resource="#software"/>
+  </skos:ConceptScheme>
+  <skos:Concept rdf:about="#standards">
+    <skos:prefLabel xml:lang="en">Standards, languages and vocabularies</skos:prefLabel>
+    <skos:topConceptOf rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#software">
+    <skos:prefLabel xml:lang="en">Software and services</skos:prefLabel>
+    <skos:topConceptOf rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/adms/assettype/Schema">
+    <skos:prefLabel xml:lang="en">Schema</skos:prefLabel>
+    <skos:definition xml:lang="en">A schema is a concrete view on a system or information exchange, describing the structure, content, and semantics of data. (ADMS)</skos:definition>
+    <skos:broader rdf:resource="#standards"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/adms/assettype/Ontology">
+    <skos:prefLabel xml:lang="en">Ontology</skos:prefLabel>
+    <skos:definition xml:lang="en">A formal, explicit specification of a shared conceptualization. (ADMS, after ISO 25964-2)</skos:definition>
+    <skos:broader rdf:resource="#standards"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/adms/assettype/Thesaurus">
+    <skos:prefLabel xml:lang="en">Thesaurus</skos:prefLabel>
+    <skos:definition xml:lang="en">A controlled and structured vocabulary in which concepts are represented by terms and their relationships are made explicit. (ADMS, after ISO 25964-2)</skos:definition>
+    <skos:broader rdf:resource="#standards"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/adms/assettype/Taxonomy">
+    <skos:prefLabel xml:lang="en">Taxonomy</skos:prefLabel>
+    <skos:definition xml:lang="en">A scheme of categories and subcategories used to sort and organize items of knowledge or information. (ADMS, after ISO 25964-2)</skos:definition>
+    <skos:broader rdf:resource="#standards"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/adms/assettype/CodeList">
+    <skos:prefLabel xml:lang="en">Code List</skos:prefLabel>
+    <skos:definition xml:lang="en">A complete set of data element values of a coded simple data element. (ADMS, after ISO 9735-1)</skos:definition>
+    <skos:broader rdf:resource="#standards"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/adms/assettype/CoreComponent">
+    <skos:prefLabel xml:lang="en">Core Component</skos:prefLabel>
+    <skos:definition xml:lang="en">A context-free semantic building block for creating data models, vocabularies and information exchange packages. (ADMS, after UN/CEFACT CCTS)</skos:definition>
+    <skos:broader rdf:resource="#standards"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/adms/assettype/DomainModel">
+    <skos:prefLabel xml:lang="en">Domain Model</skos:prefLabel>
+    <skos:definition xml:lang="en">A conceptual view of a system or an information exchange that identifies the entities involved and their relationships. (ADMS)</skos:definition>
+    <skos:broader rdf:resource="#standards"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/adms/assettype/InformationExchangePackageDescription">
+    <skos:prefLabel xml:lang="en">Information Exchange Package Description</skos:prefLabel>
+    <skos:definition xml:lang="en">A collection of artifacts that define and describe the structure and content of an information exchange. (ADMS)</skos:definition>
+    <skos:broader rdf:resource="#standards"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/adms/assettype/Mapping">
+    <skos:prefLabel xml:lang="en">Mapping</skos:prefLabel>
+    <skos:definition xml:lang="en">A relationship between a concept in one vocabulary and one or more concepts in another. (ADMS)</skos:definition>
+    <skos:broader rdf:resource="#standards"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/adms/assettype/NameAuthorityList">
+    <skos:prefLabel xml:lang="en">Name Authority List</skos:prefLabel>
+    <skos:definition xml:lang="en">A controlled vocabulary for naming particular entities consistently. (ADMS)</skos:definition>
+    <skos:broader rdf:resource="#standards"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/adms/assettype/ServiceDescription">
+    <skos:prefLabel xml:lang="en">Service Description</skos:prefLabel>
+    <skos:definition xml:lang="en">A set of documents that describe the interface to and semantics of a service. (ADMS)</skos:definition>
+    <skos:broader rdf:resource="#standards"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/adms/assettype/SyntaxEncodingScheme">
+    <skos:prefLabel xml:lang="en">Syntax Encoding Scheme</skos:prefLabel>
+    <skos:definition xml:lang="en">Indicates that a value is a string formatted according to a formal notation. (ADMS, after the DCMI Glossary)</skos:definition>
+    <skos:broader rdf:resource="#standards"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://jeanpaoli.github.io/ioxml-catalog/vocab/types#language">
+    <skos:prefLabel xml:lang="en">Language</skos:prefLabel>
+    <skos:definition xml:lang="en">A computer language defined in or for XML, for transformation, querying, validation, pipelines or forms. Defined by this catalogue: neither ADMS nor DCMI Type has a value for languages.</skos:definition>
+    <skos:broader rdf:resource="#standards"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/dc/dcmitype/Text">
+    <skos:prefLabel xml:lang="en">Text</skos:prefLabel>
+    <skos:definition xml:lang="en">A resource consisting primarily of words for reading. (DCMI Type Vocabulary) Used here for published guidance on using XML, such as conventions for structuring prompts.</skos:definition>
+    <skos:broader rdf:resource="#standards"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/dc/dcmitype/Software">
+    <skos:prefLabel xml:lang="en">Software</skos:prefLabel>
+    <skos:definition xml:lang="en">A computer program in source or compiled form. (DCMI Type Vocabulary)</skos:definition>
+    <skos:broader rdf:resource="#software"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://purl.org/dc/dcmitype/Service">
+    <skos:prefLabel xml:lang="en">Service</skos:prefLabel>
+    <skos:definition xml:lang="en">A system that provides one or more functions. (DCMI Type Vocabulary)</skos:definition>
+    <skos:broader rdf:resource="#software"/>
+    <skos:inScheme rdf:resource=""/>
+  </skos:Concept>
+</rdf:RDF>

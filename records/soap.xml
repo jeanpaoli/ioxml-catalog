@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="soap" status="active" xml-role="primary">
+  <dc:title>SOAP</dc:title>
+  <dc:description>An XML messaging protocol for exchanging structured information between services, usually over HTTP. SOAP 1.2 became a W3C Recommendation in 2003; it runs many enterprise, financial and government systems.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>W3C</dc:publisher>
+  <dcterms:issued>2003</dcterms:issued>
+  <specification>https://www.w3.org/TR/soap12/</specification>
+  <classification>
+    <function ref="protocols-web-services"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept450">Computer science</dc:subject>
+  </classification>
+  <related ref="wsdl" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

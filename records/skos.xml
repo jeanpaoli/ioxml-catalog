@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="skos" status="active" xml-role="one-of-several">
+  <dc:title>SKOS</dc:title>
+  <dcterms:alternative>Simple Knowledge Organization System</dcterms:alternative>
+  <dc:description>Simple Knowledge Organization System: an RDF vocabulary for thesauri, classification schemes and subject headings, often published as RDF/XML. The UNESCO Thesaurus and this catalogue's own classifications are published in SKOS.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Ontology">Ontology</dcterms:type>
+  <dc:publisher>W3C</dc:publisher>
+  <dcterms:issued>2009</dcterms:issued>
+  <doap:homepage>https://www.w3.org/2004/02/skos/</doap:homepage>
+  <specification>https://www.w3.org/TR/skos-reference/</specification>
+  <classification>
+    <function ref="knowledge-organization"/>
+    <domain ref="semantic-web"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept7984">Terminology</dc:subject>
+  </classification>
+  <related ref="dublin-core" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

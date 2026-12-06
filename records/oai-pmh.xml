@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="oai-pmh" status="active" xml-role="primary">
+  <dc:title>OAI-PMH</dc:title>
+  <dcterms:alternative>Open Archives Initiative Protocol for Metadata Harvesting</dcterms:alternative>
+  <dc:description>Open Archives Initiative Protocol for Metadata Harvesting: harvesting of metadata from repositories over HTTP, with XML responses and Dublin Core as the shared minimum. Used by libraries, archives, Europeana and institutional repositories.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>Open Archives Initiative</dc:publisher>
+  <dcterms:issued>2001</dcterms:issued>
+  <doap:homepage>https://www.openarchives.org/pmh/</doap:homepage>
+  <classification>
+    <function ref="protocols-web-services"/>
+    <domain ref="preservation-harvesting"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept514">Information retrieval</dc:subject>
+  </classification>
+  <related ref="dublin-core" type="see-also"/>
+  <related ref="oai-ore" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

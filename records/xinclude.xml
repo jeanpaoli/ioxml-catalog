@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="xinclude" status="active" xml-role="primary">
+  <dc:title>XInclude</dc:title>
+  <dcterms:alternative>XML Inclusions</dcterms:alternative>
+  <dc:description>XML Inclusions: a standard way to assemble an XML document from several files or fragments, supported by most XML parsers and processors.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/SyntaxEncodingScheme">Syntax encoding scheme</dcterms:type>
+  <dc:publisher>W3C</dc:publisher>
+  <dcterms:issued>2004</dcterms:issued>
+  <specification>https://www.w3.org/TR/xinclude/</specification>
+  <classification>
+    <function ref="inclusion-assembly"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept450">Computer science</dc:subject>
+  </classification>
+  <related ref="xpointer" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

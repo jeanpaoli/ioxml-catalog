@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="mage-ml" status="superseded" xml-role="primary">
+  <dc:title>MAGE-ML</dc:title>
+  <dcterms:alternative>MicroArray Gene Expression Markup Language</dcterms:alternative>
+  <dc:description>MicroArray Gene Expression Markup Language: an XML format for exchanging data from microarray experiments, developed by the MGED Society in the early 2000s.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>MGED Society</dc:publisher>
+  <classification>
+    <function ref="data-exchange"/>
+    <domain ref="biology"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept219">Biology</dc:subject>
+  </classification>
+  <status-note>Superseded in practice: replaced by MAGE-TAB, a simpler tab-delimited format. Proposed in the project document as an early test case for workplan step 3: locating archived schemas and documentation.</status-note>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

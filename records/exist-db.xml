@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="exist-db" status="active" xml-role="primary">
+  <dc:title>eXist-db</dc:title>
+  <dc:description>An open-source native XML database and application platform: documents are stored, indexed and queried with XQuery, and whole web applications can be written in XQuery, XSLT and XForms. Widely used in digital humanities projects.</dc:description>
+  <dcterms:type uri="http://purl.org/dc/dcmitype/Software">Software</dcterms:type>
+  <dc:publisher>eXist-db community</dc:publisher>
+  <doap:homepage>https://exist-db.org/</doap:homepage>
+  <doap:repository>https://github.com/eXist-db/exist</doap:repository>
+  <license spdx="LGPL-2.1-only"/>
+  <classification>
+    <function ref="querying"/>
+    <domain ref="scholarly-edition"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept6081">Computer software</dc:subject>
+  </classification>
+  <related ref="xquery" type="built-on"/>
+  <related ref="basex" type="alternative-to"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

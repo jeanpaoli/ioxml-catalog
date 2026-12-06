@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="codemeta" status="active" xml-role="one-of-several">
+  <dc:title>CodeMeta</dc:title>
+  <dc:description>A metadata vocabulary for software, based on schema.org and designed for research software citation, discovery and preservation. It is usually written in JSON-LD; Software Heritage also uses its terms in XML deposits.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Ontology">Ontology</dcterms:type>
+  <dc:publisher>CodeMeta project</dc:publisher>
+  <doap:homepage>https://codemeta.github.io/</doap:homepage>
+  <doap:repository>https://github.com/codemeta/codemeta</doap:repository>
+  <classification>
+    <function ref="descriptive-metadata"/>
+    <domain ref="generic-metadata"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept6081">Computer software</dc:subject>
+  </classification>
+  <related ref="doap" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

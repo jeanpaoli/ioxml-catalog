@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="tei" status="active" xml-role="primary">
+  <dc:title>TEI</dc:title>
+  <dcterms:alternative>Text Encoding Initiative Guidelines</dcterms:alternative>
+  <dc:description>Guidelines for encoding texts in the humanities and social sciences: manuscripts, scholarly editions, dictionaries, transcriptions of speech. Maintained since 1987 by a community that also created ODD, a literate way of writing schemas.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>TEI Consortium</dc:publisher>
+  <doap:homepage>https://tei-c.org/</doap:homepage>
+  <specification>https://tei-c.org/guidelines/p5/</specification>
+  <doap:repository>https://github.com/TEIC/TEI</doap:repository>
+  <classification>
+    <function ref="text-encoding"/>
+    <function ref="modeling-validation"/>
+    <domain ref="scholarly-edition"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept8324">Manuscripts</dc:subject>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept6021">Electronic publishing</dc:subject>
+  </classification>
+  <related ref="mei" type="see-also"/>
+  <related ref="jats" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="tmx" status="dormant" xml-role="primary">
+  <dc:title>TMX</dc:title>
+  <dcterms:alternative>Translation Memory eXchange</dcterms:alternative>
+  <dc:description>Translation Memory eXchange: the interchange format for translation memories, the aligned source and target segments that translation tools reuse.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>LISA</dc:publisher>
+  <formal-standard>ETSI GS LIS 002</formal-standard>
+  <specification>https://gala-global.org/tmx-14b</specification>
+  <classification>
+    <function ref="multilingual-terminology"/>
+    <domain ref="terminology-translation"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept314">Translation</dc:subject>
+  </classification>
+  <status-note>The specification has not changed since version 1.4b (2005); a 2.0 draft from 2007 was not pursued. LISA, its publisher, closed in 2011 and named ETSI as successor, which republished it as GS LIS 002 in 2013. GALA hosts the 2005 text. Translation tools still read and write TMX.</status-note>
+  <related ref="xliff" type="see-also"/>
+  <related ref="tbx" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

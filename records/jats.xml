@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="jats" status="active" xml-role="primary">
+  <dc:title>JATS</dc:title>
+  <dcterms:alternative>Journal Article Tag Suite</dcterms:alternative>
+  <dc:description>Journal Article Tag Suite: the standard for tagging journal articles, used by publishers and by archives such as PubMed Central. It descends from the NLM journal DTDs.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>NISO</dc:publisher>
+  <dcterms:issued>2012</dcterms:issued>
+  <formal-standard>ANSI/NISO Z39.96</formal-standard>
+  <doap:homepage>https://jats.nlm.nih.gov/</doap:homepage>
+  <classification>
+    <function ref="text-encoding"/>
+    <domain ref="general-publishing"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept6021">Electronic publishing</dc:subject>
+  </classification>
+  <related ref="tei" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="xmldsig" status="active" xml-role="primary">
+  <dc:title>XML Signature</dc:title>
+  <dcterms:alternative>XML-Signature Syntax and Processing</dcterms:alternative>
+  <dc:description>Digital signatures for XML documents or parts of them. SAML, electronic invoices and the European XAdES signatures are built on it.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>W3C</dc:publisher>
+  <dc:publisher>IETF</dc:publisher>
+  <dcterms:issued>2002</dcterms:issued>
+  <formal-standard>RFC 3275</formal-standard>
+  <specification>https://www.w3.org/TR/xmldsig-core1/</specification>
+  <classification>
+    <function ref="security"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept523">Information technology</dc:subject>
+  </classification>
+  <related ref="xmlenc" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

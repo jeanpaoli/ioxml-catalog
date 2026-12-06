@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="spdx" status="active" xml-role="one-of-several">
+  <dc:title>SPDX</dc:title>
+  <dcterms:alternative>Software Package Data Exchange</dcterms:alternative>
+  <dc:description>Software Package Data Exchange: an ISO standard for software bills of materials (packages, files, licences, copyrights). Its licence list gives the short identifiers, such as MIT or Apache-2.0, used across the software world and in this catalogue.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>Linux Foundation</dc:publisher>
+  <dcterms:issued>2011</dcterms:issued>
+  <formal-standard>ISO/IEC 5962</formal-standard>
+  <doap:homepage>https://spdx.dev/</doap:homepage>
+  <specification>https://spdx.org/licenses/</specification>
+  <classification>
+    <function ref="preservation-rights"/>
+    <domain ref="generic-metadata"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept6081">Computer software</dc:subject>
+  </classification>
+  <related ref="doap" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

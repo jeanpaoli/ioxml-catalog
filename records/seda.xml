@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="seda" status="active" xml-role="primary">
+  <dc:title>SEDA</dc:title>
+  <dcterms:alternative>Standard d'échange de données pour l'archivage</dcterms:alternative>
+  <dc:description>Standard d'échange de données pour l'archivage: the French standard for transferring digital records and their metadata to archives, maintained by the Service interministériel des Archives de France.</dc:description>
+  <dcterms:type uri="http://purl.org/adms/assettype/Schema">Schema</dcterms:type>
+  <dc:publisher>Service interministériel des Archives de France</dc:publisher>
+  <dcterms:issued>2006</dcterms:issued>
+  <doap:homepage>https://francearchives.gouv.fr/seda/</doap:homepage>
+  <classification>
+    <function ref="packaging"/>
+    <function ref="data-exchange"/>
+    <domain ref="archives"/>
+    <domain ref="preservation-harvesting"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept492">Archives</dc:subject>
+  </classification>
+  <related ref="premis" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>

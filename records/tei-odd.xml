@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/entry.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/entry.sch" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<entry xmlns="urn:ioxml:catalog"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:dcterms="http://purl.org/dc/terms/"
+       xmlns:doap="http://usefulinc.com/ns/doap#"
+       id="tei-odd" status="active" xml-role="primary">
+  <dc:title>TEI ODD</dc:title>
+  <dcterms:alternative>One Document Does it all</dcterms:alternative>
+  <dc:description>One Document Does it all: the TEI's literate schema language. Documentation and schema rules are written together in one TEI document, from which RELAX NG, XSD or DTD schemas and reference documentation are generated. MEI is also defined in ODD.</dc:description>
+  <dcterms:type uri="https://jeanpaoli.github.io/ioxml-catalog/vocab/types#language">Language</dcterms:type>
+  <dc:publisher>TEI Consortium</dc:publisher>
+  <doap:homepage>https://tei-c.org/guidelines/customization/</doap:homepage>
+  <classification>
+    <function ref="modeling-validation"/>
+    <domain ref="scholarly-edition"/>
+    <dc:subject scheme="unesco" uri="http://vocabularies.unesco.org/thesaurus/concept450">Computer science</dc:subject>
+  </classification>
+  <related ref="tei" type="built-on"/>
+  <related ref="relax-ng" type="see-also"/>
+  <related ref="mei" type="see-also"/>
+  <record-info>
+    <dcterms:created>2026-12-05</dcterms:created>
+    <dcterms:modified>2026-12-05</dcterms:modified>
+    <curation state="draft">Seed entry written from public sources; pending review by a curator.</curation>
+  </record-info>
+</entry>
