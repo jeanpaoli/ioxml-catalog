@@ -4,7 +4,9 @@
   Part 2: performance plans and reports.
 
   The build validates this file against the StratML schema, fills in the indicators
-  whose Identifier ends in "-count" from the records, and turns it into plan.html.
+  whose Identifier ends in "-count" from the records, and generates the About page from it:
+  goals (Vision, Mission), audience (Stakeholder), workplan and progress (Goal, Objective)
+  and principles (Value).
   Status values used in ActualResult/Descriptor: Done, In progress, Planned, Open question.
 -->
 <PerformancePlanOrReport xmlns="urn:ISO:std:iso:17469:tech:xsd:PerformancePlanOrReport" Type="Performance_Plan">
@@ -21,7 +23,7 @@
       </Stakeholder>
       <Stakeholder StakeholderTypeType="Generic_Group">
         <Name>The wider technical community</Name>
-        <Description>People who could adopt XML technologies, reached through pathways such as AI, minimal computing and low tech.</Description>
+        <Description>Because XML technologies are used in so many contexts, the catalogue offers differentiated pathways (AI, minimal computing and low tech, and others) and learning paths that make these technologies easier to adopt.</Description>
         <Role><Name>New audiences</Name><RoleType>Beneficiary</RoleType></Role>
       </Stakeholder>
       <Stakeholder StakeholderTypeType="Generic_Group">
@@ -45,7 +47,7 @@
       <Identifier>vision</Identifier>
     </Vision>
     <Mission>
-      <Description>Bring together XML applications from every field, describe each one, record where it stands in its lifecycle, and help organise the stewardship of dormant projects.</Description>
+      <Description>The directory brings together XML applications from every field, and describes what each one does, where it is used and who maintains it. It also records where each application stands in its lifecycle. For dormant or superseded projects, it points users to archived resources and successors, and helps organise their transfer and stewardship. This work could eventually lead to a stewardship strategy taken on by an international XML organisation.</Description>
       <Identifier>mission</Identifier>
     </Mission>
     <Value>
@@ -54,7 +56,7 @@
     </Value>
     <Value>
       <Name>Human curation</Name>
-      <Description>An authoritative directory needs curators. Suggestions become candidate entries, published after a curator has validated them.</Description>
+      <Description>An authoritative directory needs human curation. The catalogue follows a hybrid model: suggestions, whether submitted by people or one day harvested automatically, become candidate entries, and are published only after a curator has validated them. Every record shows its curation state: the seed entries of this prototype are marked Draft until a curator reviews them.</Description>
     </Value>
     <Value>
       <Name>Open standards and open data</Name>
@@ -180,7 +182,6 @@
       <Description>Find projects that are dormant or in need of revival, and arrange their stewardship and custody.</Description>
       <Identifier>step-3</Identifier>
       <SequenceIndicator>3</SequenceIndicator>
-      <OtherInformation>This work could eventually lead to a stewardship strategy taken on by an international XML organisation.</OtherInformation>
       <Objective>
         <Name>Record the lifecycle status of every entry</Name>
         <Description>Each entry says whether the application is active, dormant, at risk or superseded, and points to archived resources and successors.</Description>

@@ -421,9 +421,7 @@ a.chip:hover { background: color-mix(in srgb, var(--c) 16%, white); color: color
 .objectives p { margin: 4px 0 0; font-size: .92rem; }
 .objectives p.result { color: var(--ink-2); }
 .objectives p.measure b { font-family: var(--serif); font-size: 1.15rem; color: var(--ink); }
-.more-link { margin-top: 16px; }
-.more-link a { display: inline-flex; gap: 6px; align-items: center; font-weight: 600; }
-.more-link svg { width: 16px; height: 16px; }
+.source-note { margin: 0 0 32px; padding: 12px 16px; background: #fff; border: 1px solid var(--line); border-radius: 10px; font-size: .92rem; color: var(--muted); }
 .here { font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); padding: 3px 8px; border-radius: 6px; }
 .std-table { width: 100%; border-collapse: collapse; font-size: .95rem; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
 .std-table th, .std-table td { text-align: left; padding: 12px 16px; border-bottom: 1px solid #f1efea; vertical-align: top; }

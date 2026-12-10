@@ -3,7 +3,7 @@
   IOXML Catalog — the project's goals and workplan, from plan/ioxml-catalog.xml (StratML, ISO 17469-1).
 
   export-plan  writes data/plan.xml: the plan with its counts filled in from the records
-  plan-page    writes plan.html
+  plan-steps   the workplan with progress, shown on the About page
   Included by site.xsl.
 -->
 <xsl:stylesheet version="3.0"
@@ -70,9 +70,9 @@
     <span class="badge p-{lower-case(replace($status, ' ', '-'))}">{$status}</span>
   </xsl:function>
 
-  <!-- The workplan steps, as shown on the About page and the plan page. -->
+  <!-- The workplan steps, with their objectives and progress. -->
   <xsl:template name="plan-steps">
-    <xsl:param name="objectives" as="xs:boolean" select="false()"/>
+    <xsl:param name="objectives" as="xs:boolean" select="true()"/>
     <div class="steps">
       <xsl:for-each select="$plan//s:Goal">
         <xsl:variable name="status" select="f:goal-status(.)"/>
@@ -103,78 +103,6 @@
         </div>
       </xsl:for-each>
     </div>
-  </xsl:template>
-
-  <xsl:template name="plan-page">
-    <xsl:variable name="core" select="$plan/s:PerformancePlanOrReport/s:StrategicPlanCore"/>
-    <xsl:call-template name="page">
-      <xsl:with-param name="file" select="'plan.html'"/>
-      <xsl:with-param name="title" select="'Goals and workplan'"/>
-      <xsl:with-param name="description" select="string($core/s:Vision/s:Description)"/>
-      <xsl:with-param name="current" select="'about'"/>
-      <xsl:with-param name="content">
-        <div class="page-head">
-          <div class="wrap">
-            <div class="eyebrow">About the project</div>
-            <h1>Goals and workplan</h1>
-            <p class="lede">{$core/s:Vision/s:Description}</p>
-          </div>
-        </div>
-        <div class="wrap about">
-          <nav aria-label="On this page">
-            <a href="#mission">Mission</a>
-            <a href="#workplan">Workplan and progress</a>
-            <a href="#values">Values</a>
-            <a href="#stakeholders">Stakeholders</a>
-            <a href="#stratml">This plan in StratML</a>
-          </nav>
-          <div>
-            <section id="mission">
-              <h2>Mission</h2>
-              <div class="prose"><p>{$core/s:Mission/s:Description}</p></div>
-            </section>
-            <section id="workplan">
-              <h2>Workplan and progress</h2>
-              <xsl:call-template name="plan-steps">
-                <xsl:with-param name="objectives" select="true()"/>
-              </xsl:call-template>
-            </section>
-            <section id="values">
-              <h2>Values</h2>
-              <div class="cards">
-                <xsl:for-each select="$core/s:Value">
-                  <div class="card"><div class="top"><h3>{s:Name}</h3></div><p class="desc">{s:Description}</p></div>
-                </xsl:for-each>
-              </div>
-            </section>
-            <section id="stakeholders">
-              <h2>Stakeholders</h2>
-              <table class="std-table">
-                <thead><tr><th>Who</th><th>Role</th></tr></thead>
-                <tbody>
-                  <xsl:for-each select="$core/s:Organization/s:Stakeholder">
-                    <tr><td>{s:Name}</td><td>{s:Description}</td></tr>
-                  </xsl:for-each>
-                </tbody>
-              </table>
-            </section>
-            <section id="stratml">
-              <h2>This plan in StratML</h2>
-              <div class="prose">
-                <p>This page is generated from a plan written in
-                  <a href="entry/stratml.html">StratML</a> (ISO 17469-1), the standard XML vocabulary
-                  for strategic and performance plans. The build validates it against the StratML
-                  schema and fills in the counts from the records, so the progress shown here is
-                  always current.</p>
-              </div>
-              <div class="data-links" style="margin-top:20px">
-                <a href="data/plan.xml"><b>Goals and workplan</b><span>StratML, Part 2</span><br/><code>data/plan.xml</code></a>
-              </div>
-            </section>
-          </div>
-        </div>
-      </xsl:with-param>
-    </xsl:call-template>
   </xsl:template>
 
 </xsl:stylesheet>

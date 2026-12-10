@@ -9,7 +9,7 @@
           data/dublin-core.xml  simple Dublin Core (oai_dc) records, ready for OAI-PMH
           rss.xml           RSS 2.0 feed of entries
           feed.xml          Atom feed of entries
-          data/plan.xml     the project's goals and workplan in StratML (see plan.xsl)
+          data/plan.xml     the project's goals, audience, workplan and principles in StratML (plan.xsl)
   Run   : java -cp saxon.jar net.sf.saxon.Transform -xsl:xslt/site.xsl -it:main out=file:/…/_site/
 -->
 <xsl:stylesheet version="3.0"
@@ -24,6 +24,7 @@
     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
     xmlns:f="urn:ioxml:xslt-functions"
     xmlns:xf="http://www.w3.org/2002/xforms"
+    xmlns:s="urn:ISO:std:iso:17469:tech:xsd:PerformancePlanOrReport"
     exclude-result-prefixes="#all"
     expand-text="yes">
 
@@ -216,7 +217,6 @@
     <xsl:call-template name="stewardship-page"/>
     <xsl:for-each select="f:top($P)"><xsl:call-template name="pathway-page"/></xsl:for-each>
     <xsl:call-template name="about-page"/>
-    <xsl:call-template name="plan-page"/>
     <xsl:call-template name="contribute-page"/>
     <xsl:apply-templates select="$entries" mode="entry-page"/>
     <xsl:call-template name="export-rdf"/>
@@ -303,7 +303,6 @@
                 <div>
                   <h4>Project</h4>
                   <a href="{$root}about.html">About the catalogue</a>
-                  <a href="{$root}plan.html">Goals and workplan</a>
                   <a href="{$root}contribute.html">Suggest an application</a>
                   <a href="{$repo-url}">Source on GitHub</a>
                 </div>
@@ -967,6 +966,7 @@
   <!-- ============================================================ -->
 
   <xsl:template name="about-page">
+    <xsl:variable name="core" select="$plan/s:PerformancePlanOrReport/s:StrategicPlanCore"/>
     <xsl:call-template name="page">
       <xsl:with-param name="file" select="'about.html'"/>
       <xsl:with-param name="title" select="'About'"/>
@@ -976,54 +976,47 @@
           <div class="wrap">
             <div class="eyebrow">About the project</div>
             <h1>Why a catalogue of XML applications?</h1>
-            <p class="lede">One place to find XML applications in every field: what they do,
-              where they are used and who maintains them.</p>
+            <p class="lede">{$core/s:Vision/s:Description}</p>
           </div>
         </div>
         <div class="wrap about">
           <nav aria-label="On this page">
             <a href="#goals">Goals</a>
             <a href="#audience">Audience</a>
-            <a href="#workplan">Workplan</a>
-            <a href="#curation">How entries are curated</a>
+            <a href="#workplan">Workplan and progress</a>
+            <a href="#principles">Principles</a>
             <a href="#standards">Standards used</a>
             <a href="#data">Open data</a>
           </nav>
           <div>
+            <p class="source-note">The goals, audience, workplan and principles on this page come from
+              the project's plan, written in <a href="entry/stratml.html">StratML</a> (ISO 17469-1):
+              <a href="data/plan.xml"><code>data/plan.xml</code></a>.</p>
             <section id="goals">
               <h2>Goals</h2>
-              <div class="prose">
-                <p>The directory brings together XML applications from every field, and describes
-                  what each one does, where it is used and who maintains it.</p>
-                <p>It also records where each application stands in its lifecycle. For dormant or
-                  superseded projects, it points users to archived resources and successors, and
-                  helps organise their transfer and stewardship. This work could eventually lead to a
-                  stewardship strategy taken on by an international XML organisation.</p>
-              </div>
+              <div class="prose"><p>{$core/s:Mission/s:Description}</p></div>
             </section>
             <section id="audience">
               <h2>Audience</h2>
-              <div class="prose">
-                <p>XML users, and the wider technical community. Because XML technologies are used
-                  in so many contexts, the catalogue aims to offer differentiated pathways (AI,
-                  minimal computing and low tech, and others) and learning paths that make these
-                  technologies easier to adopt.</p>
-              </div>
+              <table class="std-table">
+                <thead><tr><th>Who</th><th>Role</th></tr></thead>
+                <tbody>
+                  <xsl:for-each select="$core/s:Organization/s:Stakeholder">
+                    <tr><td>{s:Name}</td><td>{s:Description}</td></tr>
+                  </xsl:for-each>
+                </tbody>
+              </table>
             </section>
             <section id="workplan">
-              <h2>Workplan</h2>
+              <h2>Workplan and progress</h2>
               <xsl:call-template name="plan-steps"/>
-              <p class="more-link"><a href="plan.html#workplan">Objectives and progress of each step <xsl:sequence select="f:icon('arrow')"/></a></p>
             </section>
-            <section id="curation">
-              <h2>How entries are curated</h2>
+            <section id="principles">
+              <h2>Principles</h2>
               <div class="prose">
-                <p>An authoritative directory needs human curation. The catalogue follows a hybrid
-                  model: suggestions, whether submitted by people or one day harvested automatically,
-                  become <em>candidate entries</em>, and are published only after a curator has
-                  validated them.</p>
-                <p>Every record shows its curation state. The seed entries of this prototype are
-                  marked <span class="badge draft">Draft</span> until a curator reviews them.</p>
+                <xsl:for-each select="$core/s:Value">
+                  <p><b>{s:Name}.</b> {s:Description}</p>
+                </xsl:for-each>
               </div>
             </section>
             <section id="standards">
@@ -1044,7 +1037,7 @@
                   <tr><td>XHTML</td><td>Every page of this website.</td></tr>
                   <tr><td>XForms 1.1</td><td>The contribution form, run in the browser by XSLTForms.</td></tr>
                   <tr><td>RSS 2.0 and Atom</td><td>Feeds of entries.</td></tr>
-                  <tr><td>StratML</td><td>The project's <a href="plan.html">goals and workplan</a>, with progress counted from the records.</td></tr>
+                  <tr><td>StratML</td><td>The goals, audience, workplan and principles on this page, with progress counted from the records.</td></tr>
                 </tbody>
               </table>
             </section>
@@ -1060,7 +1053,7 @@
                 <a href="vocab/domains.rdf"><b>Domains</b><span>SKOS concept scheme</span><br/><code>vocab/domains.rdf</code></a>
                 <a href="vocab/types.rdf"><b>Types</b><span>ADMS + DCMI Type selection</span><br/><code>vocab/types.rdf</code></a>
                 <a href="vocab/pathways.rdf"><b>Pathways</b><span>SKOS concept scheme</span><br/><code>vocab/pathways.rdf</code></a>
-                <a href="data/plan.xml"><b>Goals and workplan</b><span>StratML</span><br/><code>data/plan.xml</code></a>
+                <a href="data/plan.xml"><b>Project plan</b><span>StratML: goals, workplan, progress</span><br/><code>data/plan.xml</code></a>
                 <a href="schema/entry.rnc"><b>Record schema</b><span>RELAX NG compact</span><br/><code>schema/entry.rnc</code></a>
                 <a href="schema/entry.sch"><b>Record rules</b><span>Schematron</span><br/><code>schema/entry.sch</code></a>
               </div>

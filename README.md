@@ -30,8 +30,8 @@ records/*.xml ──RELAX NG──▶ ──Schematron──▶ ──XSLT 3.0�
 | `vocab/` | Controlled vocabularies in SKOS: types (ADMS + DCMI Type), technical functions, subject domains, pathways (e.g. minimal computing), lifecycle status. |
 | `xslt/site.xsl` | Generates every page and every export. |
 | `xslt/contribute.xsl` | The contribution form, written in XForms 1.1. |
-| `plan/ioxml-catalog.xml` | The project's goals, workplan and progress, in **StratML** (ISO 17469-1). |
-| `xslt/plan.xsl` | Fills in the plan's counts from the records, and generates the Goals and workplan page. |
+| `plan/ioxml-catalog.xml` | The project's goals, audience, workplan and principles, in **StratML** (ISO 17469-1). The About page is generated from it. |
+| `xslt/plan.xsl` | Fills in the plan's counts from the records, and renders the workplan on the About page. |
 | `xslt/xhtml.xsl` | Puts the compiled form page in the XHTML namespace, like every other page. |
 | `assets/` | CSS, logo, and two small scripts (the search filters on the Entries page, the element cloud on the home page). |
 | `lib/xsltforms/` | XSLTForms, the XForms engine (LGPL-2.1), used unmodified. |
@@ -51,10 +51,10 @@ Each record reuses existing vocabularies rather than inventing new ones:
 - **SKOS** for the type, function, domain, pathway and status vocabularies
 - **UNESCO Thesaurus** concept URIs for subject indexing
 
-The project's own goals and workplan are written in **StratML** (`plan/ioxml-catalog.xml`),
-validated against the StratML schema. The build counts entries, reviewed entries and flagged
-entries from the records, writes them into the published plan (`data/plan.xml`), and generates
-the Goals and workplan page from it.
+The project's own goals, audience, workplan and principles are written in **StratML**
+(`plan/ioxml-catalog.xml`), validated against the StratML schema. The build counts entries,
+reviewed entries and flagged entries from the records, writes them into the published plan
+(`data/plan.xml`), and generates the About page from it.
 
 Exports: a **DCAT** catalogue of **ADMS** assets (`data/catalog.rdf`), Dublin Core
 `oai_dc` records ready for OAI-PMH (`data/dublin-core.xml`), all records in one
