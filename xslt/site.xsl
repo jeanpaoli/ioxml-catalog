@@ -9,6 +9,7 @@
           data/dublin-core.xml  simple Dublin Core (oai_dc) records, ready for OAI-PMH
           rss.xml           RSS 2.0 feed of entries
           feed.xml          Atom feed of entries
+          data/plan.xml     the project's goals and workplan in StratML (see plan.xsl)
   Run   : java -cp saxon.jar net.sf.saxon.Transform -xsl:xslt/site.xsl -it:main out=file:/…/_site/
 -->
 <xsl:stylesheet version="3.0"
@@ -36,6 +37,7 @@
   <xsl:param name="build" as="xs:string" select="resolve-uri('../_build/', static-base-uri())"/>
 
   <xsl:include href="contribute.xsl"/>
+  <xsl:include href="plan.xsl"/>
 
   <xsl:variable name="config" select="doc($src || 'config.xml')/config"/>
   <xsl:variable name="site-title" select="string($config/title)"/>
@@ -214,6 +216,7 @@
     <xsl:call-template name="stewardship-page"/>
     <xsl:for-each select="f:top($P)"><xsl:call-template name="pathway-page"/></xsl:for-each>
     <xsl:call-template name="about-page"/>
+    <xsl:call-template name="plan-page"/>
     <xsl:call-template name="contribute-page"/>
     <xsl:apply-templates select="$entries" mode="entry-page"/>
     <xsl:call-template name="export-rdf"/>
@@ -221,6 +224,7 @@
     <xsl:call-template name="export-dc"/>
     <xsl:call-template name="export-rss"/>
     <xsl:call-template name="export-atom"/>
+    <xsl:call-template name="export-plan"/>
     <xsl:message>Built {count($entries)} entries into {$out}</xsl:message>
   </xsl:template>
 
@@ -299,6 +303,7 @@
                 <div>
                   <h4>Project</h4>
                   <a href="{$root}about.html">About the catalogue</a>
+                  <a href="{$root}plan.html">Goals and workplan</a>
                   <a href="{$root}contribute.html">Suggest an application</a>
                   <a href="{$repo-url}">Source on GitHub</a>
                 </div>
@@ -1007,17 +1012,8 @@
             </section>
             <section id="workplan">
               <h2>Workplan</h2>
-              <div class="steps">
-                <div class="step now"><span class="num">1</span><div>
-                  <h3>Adopt a standard and create the directory <span class="here">This prototype</span></h3>
-                  <p>A record format built on existing standards, controlled vocabularies, and a published directory.</p></div></div>
-                <div class="step"><span class="num">2</span><div>
-                  <h3>Make it collaborative and spread the word</h3>
-                  <p>Contributions through a public form and Git-based review; dissemination; possibly an MCP interface for AI agents.</p></div></div>
-                <div class="step"><span class="num">3</span><div>
-                  <h3>Identify dormant projects and organise stewardship</h3>
-                  <p>Get in touch with the people in charge of dormant projects and arrange stewardship and custody.</p></div></div>
-              </div>
+              <xsl:call-template name="plan-steps"/>
+              <p class="more-link"><a href="plan.html#workplan">Objectives and progress of each step <xsl:sequence select="f:icon('arrow')"/></a></p>
             </section>
             <section id="curation">
               <h2>How entries are curated</h2>
@@ -1048,6 +1044,7 @@
                   <tr><td>XHTML</td><td>Every page of this website.</td></tr>
                   <tr><td>XForms 1.1</td><td>The contribution form, run in the browser by XSLTForms.</td></tr>
                   <tr><td>RSS 2.0 and Atom</td><td>Feeds of entries.</td></tr>
+                  <tr><td>StratML</td><td>The project's <a href="plan.html">goals and workplan</a>, with progress counted from the records.</td></tr>
                 </tbody>
               </table>
             </section>
@@ -1063,6 +1060,7 @@
                 <a href="vocab/domains.rdf"><b>Domains</b><span>SKOS concept scheme</span><br/><code>vocab/domains.rdf</code></a>
                 <a href="vocab/types.rdf"><b>Types</b><span>ADMS + DCMI Type selection</span><br/><code>vocab/types.rdf</code></a>
                 <a href="vocab/pathways.rdf"><b>Pathways</b><span>SKOS concept scheme</span><br/><code>vocab/pathways.rdf</code></a>
+                <a href="data/plan.xml"><b>Goals and workplan</b><span>StratML</span><br/><code>data/plan.xml</code></a>
                 <a href="schema/entry.rnc"><b>Record schema</b><span>RELAX NG compact</span><br/><code>schema/entry.rnc</code></a>
                 <a href="schema/entry.sch"><b>Record rules</b><span>Schematron</span><br/><code>schema/entry.sch</code></a>
               </div>

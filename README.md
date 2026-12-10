@@ -30,6 +30,8 @@ records/*.xml ──RELAX NG──▶ ──Schematron──▶ ──XSLT 3.0�
 | `vocab/` | Controlled vocabularies in SKOS: types (ADMS + DCMI Type), technical functions, subject domains, pathways (e.g. minimal computing), lifecycle status. |
 | `xslt/site.xsl` | Generates every page and every export. |
 | `xslt/contribute.xsl` | The contribution form, written in XForms 1.1. |
+| `plan/ioxml-catalog.xml` | The project's goals, workplan and progress, in **StratML** (ISO 17469-1). |
+| `xslt/plan.xsl` | Fills in the plan's counts from the records, and generates the Goals and workplan page. |
 | `xslt/xhtml.xsl` | Puts the compiled form page in the XHTML namespace, like every other page. |
 | `assets/` | CSS, logo, and two small scripts (the search filters on the Entries page, the element cloud on the home page). |
 | `lib/xsltforms/` | XSLTForms, the XForms engine (LGPL-2.1), used unmodified. |
@@ -44,10 +46,15 @@ Each record reuses existing vocabularies rather than inventing new ones:
 - **DOAP** for homepage and source repository
 - **SPDX** for license identifiers
 - **dcterms:type** with values from **ADMS** asset types (Schema, Ontology, …) and the
-  **DCMI Type** vocabulary (Software, Service); one catalogue value, *Language*, fills a gap
+  **DCMI Type** vocabulary (Software, Service, Text); one catalogue value, *Language*, fills a gap
   neither list covers (XSLT, XQuery, RELAX NG, …). See `vocab/types.rdf`.
 - **SKOS** for the type, function, domain, pathway and status vocabularies
 - **UNESCO Thesaurus** concept URIs for subject indexing
+
+The project's own goals and workplan are written in **StratML** (`plan/ioxml-catalog.xml`),
+validated against the StratML schema. The build counts entries, reviewed entries and flagged
+entries from the records, writes them into the published plan (`data/plan.xml`), and generates
+the Goals and workplan page from it.
 
 Exports: a **DCAT** catalogue of **ADMS** assets (`data/catalog.rdf`), Dublin Core
 `oai_dc` records ready for OAI-PMH (`data/dublin-core.xml`), all records in one
@@ -85,8 +92,8 @@ document (`data/catalog.xml`), an **RSS 2.0** feed (`rss.xml`) and an **Atom** f
 
 ## Building locally
 
-Needs Java 11 or later. The XML tools (Saxon-HE, Jing, SchXslt2) are downloaded
-from Maven Central on the first run; XSLTForms is included in `lib/`.
+Needs Java 11 or later. The XML tools (Saxon-HE, Jing, Xerces, SchXslt2) are
+downloaded from Maven Central on the first run, and the StratML schema from stratml.us; XSLTForms is included in `lib/`.
 
 ```bash
 ./build.sh            # validate all records, then build _site/
