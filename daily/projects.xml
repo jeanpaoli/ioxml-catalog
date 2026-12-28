@@ -548,6 +548,7 @@
     <curation>pending</curation>
     <record>
       <change date="2026-12-15" type="found"/>
+      <change date="2026-12-28" type="shown"/>
     </record>
   </resource>
   <resource id="https://github.com/speedata/publisher" kind="software" xml:lang="en">
